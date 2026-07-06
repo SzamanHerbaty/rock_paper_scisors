@@ -12,7 +12,7 @@ function getComputerChoice() {
 
 function getHumanChoice() {
 
-    let humanChoice = prompt("Enter your choice").toLocaleLowerCase();
+    let humanChoice = prompt("Enter your choice").toLocaleLowerCase().trim();
 
 
     while (humanChoice != "rock" && humanChoice != "paper" && humanChoice != "scissors"){
